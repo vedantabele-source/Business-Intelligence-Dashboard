@@ -1,0 +1,61 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,City,Region,Category,Product,Quantity,Unit_Price_INR,Sales_INR
+ORD003,2026-01-14,C002,Diya Patil,Mumbai,West,Furniture,Office Chair,2,6505.57,13011.14
+ORD002,2026-01-16,C002,Diya Patil,Mumbai,West,Electronics,Smartphone,5,17775.13,88875.65
+ORD042,2026-01-28,C006,Meera Singh,Jaipur,North,Electronics,Printer,4,11936.69,47746.76
+ORD016,2026-01-29,C009,Arjun Rao,Hyderabad,South,Furniture,Office Chair,3,6856.57,20569.71
+ORD051,2026-01-30,C003,Rohan Deshmukh,Nashik,West,Furniture,Office Chair,3,6206.41,18619.23
+ORD017,2026-02-03,C004,Ananya Shah,Ahmedabad,West,Electronics,Laptop,3,51177.69,153533.07
+ORD010,2026-02-05,C010,Nisha Nair,Chennai,South,Stationery,Notebook Pack,5,285.23,1426.15
+ORD037,2026-02-06,C001,Aarav Sharma,Pune,West,Furniture,Office Chair,5,6209.03,31045.15
+ORD059,2026-02-07,C005,Kabir Verma,Delhi,North,Furniture,Desk Lamp,3,1282.37,3847.11
+ORD045,2026-02-08,C007,Ishaan Gupta,Lucknow,North,Electronics,Headphones,3,2485.05,7455.15
+ORD053,2026-02-11,C008,Sara Khan,Bengaluru,South,Electronics,Headphones,1,2684.31,2684.31
+ORD060,2026-02-21,C001,Aarav Sharma,Pune,West,Furniture,Desk Lamp,5,1295.7,6478.5
+ORD043,2026-02-25,C002,Diya Patil,Mumbai,West,Electronics,Laptop,4,53898.74,215594.96
+ORD022,2026-02-26,C009,Arjun Rao,Hyderabad,South,Furniture,Desk Lamp,1,1249.11,1249.11
+ORD021,2026-03-12,C007,Ishaan Gupta,Lucknow,North,Stationery,Notebook Pack,2,323.87,647.74
+ORD044,2026-03-13,C004,Ananya Shah,Ahmedabad,West,Furniture,Office Chair,2,6537.74,13075.48
+ORD001,2026-03-13,C002,Diya Patil,Mumbai,West,Electronics,Laptop,3,49877.5,149632.5
+ORD028,2026-03-20,C002,Diya Patil,Mumbai,West,Furniture,Desk,5,9156.92,45784.6
+ORD005,2026-03-23,C010,Nisha Nair,Chennai,South,Furniture,Desk,1,9372.68,9372.68
+ORD014,2026-03-25,C002,Diya Patil,Mumbai,West,Electronics,Headphones,5,2591.65,12958.25
+ORD048,2026-03-26,C008,Sara Khan,Bengaluru,South,Furniture,Office Chair,4,6918.54,27674.16
+ORD033,2026-03-26,C003,Rohan Deshmukh,Nashik,West,Electronics,Headphones,4,2678.74,10714.96
+ORD034,2026-04-13,C005,Kabir Verma,Delhi,North,Electronics,Printer,2,12823.51,25647.02
+ORD039,2026-04-20,C002,Diya Patil,Mumbai,West,Furniture,Office Chair,3,6675.74,20027.22
+ORD011,2026-04-30,C001,Aarav Sharma,Pune,West,Furniture,Office Chair,3,7004.63,21013.89
+ORD054,2026-05-01,C003,Rohan Deshmukh,Nashik,West,Electronics,Smartphone,5,16755.73,83778.65
+ORD040,2026-05-05,C009,Arjun Rao,Hyderabad,South,Electronics,Headphones,5,2530.48,12652.4
+ORD013,2026-05-17,C003,Rohan Deshmukh,Nashik,West,Stationery,Notebook Pack,3,286.06,858.18
+ORD057,2026-06-10,C009,Arjun Rao,Hyderabad,South,Stationery,Notebook Pack,3,285.8,857.4
+ORD038,2026-06-19,C001,Aarav Sharma,Pune,West,Furniture,Office Chair,1,6921.64,6921.64
+ORD006,2026-06-22,C007,Ishaan Gupta,Lucknow,North,Stationery,Notebook Pack,3,283.46,850.38
+ORD036,2026-06-23,C008,Sara Khan,Bengaluru,South,Electronics,Smartphone,2,17207.13,34414.26
+ORD007,2026-06-26,C002,Diya Patil,Mumbai,West,Electronics,Smartphone,4,16838.54,67354.16
+ORD030,2026-07-05,C001,Aarav Sharma,Pune,West,Stationery,Notebook Pack,4,276.93,1107.72
+ORD012,2026-07-06,C002,Diya Patil,Mumbai,West,Electronics,Printer,3,11910.55,35731.65
+ORD023,2026-07-17,C003,Rohan Deshmukh,Nashik,West,Electronics,Headphones,4,2538.56,10154.24
+ORD018,2026-07-22,C004,Ananya Shah,Ahmedabad,West,Stationery,Notebook Pack,2,307.46,614.92
+ORD041,2026-08-09,C008,Sara Khan,Bengaluru,South,Electronics,Printer,2,11221.11,22442.22
+ORD004,2026-08-18,C009,Arjun Rao,Hyderabad,South,Furniture,Office Chair,5,6416.3,32081.5
+ORD049,2026-08-21,C007,Ishaan Gupta,Lucknow,North,Electronics,Laptop,4,50046.49,200185.96
+ORD026,2026-08-21,C006,Meera Singh,Jaipur,North,Electronics,Smartphone,3,17812.12,53436.36
+ORD047,2026-09-06,C001,Aarav Sharma,Pune,West,Electronics,Smartphone,2,17038.98,34077.96
+ORD050,2026-09-07,C005,Kabir Verma,Delhi,North,Electronics,Printer,5,12310.79,61553.95
+ORD027,2026-09-17,C001,Aarav Sharma,Pune,West,Furniture,Desk,5,9377.23,46886.15
+ORD035,2026-09-22,C005,Kabir Verma,Delhi,North,Electronics,Printer,3,11881.15,35643.45
+ORD029,2026-09-29,C006,Meera Singh,Jaipur,North,Electronics,Headphones,5,2681.4,13407.0
+ORD032,2026-09-30,C002,Diya Patil,Mumbai,West,Electronics,Smartphone,4,18910.15,75640.6
+ORD008,2026-10-02,C010,Nisha Nair,Chennai,South,Furniture,Desk,1,9330.81,9330.81
+ORD046,2026-10-04,C008,Sara Khan,Bengaluru,South,Electronics,Smartphone,1,18438.18,18438.18
+ORD024,2026-10-11,C007,Ishaan Gupta,Lucknow,North,Furniture,Desk Lamp,5,1152.27,5761.35
+ORD019,2026-10-15,C008,Sara Khan,Bengaluru,South,Electronics,Headphones,3,2355.85,7067.55
+ORD056,2026-10-17,C001,Aarav Sharma,Pune,West,Electronics,Smartphone,4,18453.23,73812.92
+ORD031,2026-10-18,C005,Kabir Verma,Delhi,North,Furniture,Office Chair,1,6230.51,6230.51
+ORD020,2026-10-26,C009,Arjun Rao,Hyderabad,South,Furniture,Desk,5,8896.94,44484.7
+ORD052,2026-10-27,C010,Nisha Nair,Chennai,South,Electronics,Laptop,3,48315.62,144946.86
+ORD055,2026-11-01,C007,Ishaan Gupta,Lucknow,North,Electronics,Smartphone,5,17269.1,86345.5
+ORD009,2026-11-18,C002,Diya Patil,Mumbai,West,Electronics,Printer,1,12099.92,12099.92
+ORD015,2026-11-24,C008,Sara Khan,Bengaluru,South,Electronics,Printer,3,12939.88,38819.64
+ORD025,2026-11-25,C001,Aarav Sharma,Pune,West,Electronics,Smartphone,5,18722.53,93612.65
+ORD058,2026-11-27,C004,Ananya Shah,Ahmedabad,West,Furniture,Desk,4,8468.46,33873.84
